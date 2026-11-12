@@ -8,7 +8,7 @@
     <description>The Saturday-morning on-ramp for one instructor: what tomorrow's class teaches, the real-world cases that are not on the slides, and only the week's news that a product manager can use in the room — every term in plain words.</description>
     <language>en-us</language>
     <copyright>Office Hours</copyright>
-    <lastBuildDate>Thu, 05 Nov 2026 18:03:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 12 Nov 2026 19:14:19 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/cover.jpg</url>
@@ -22,6 +22,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category>
     <itunes:owner><itunes:name>Office Hours</itunes:name><itunes:email>12261227+adil1248@users.noreply.github.com</itunes:email></itunes:owner>
+    <item>
+      <title>Episode 12 — 2026-11-12</title>
+      <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
+      <guid isPermaLink="false">office-hours-2026-11-12-c2ec08fa</guid>
+      <pubDate>Thu, 12 Nov 2026 19:10:03 +0000</pubDate>
+      <description>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play/"&gt;An Interview With Roblox CEO David Baszucki About Aggregating Play&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/ainews-d-day-decision-models-day/"&gt;[AINews] D-Day (Decision Models Day)&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/"&gt;[AINews] Mercor $750m Series D at $20B valuation, $3B run rate&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>Sources behind this episode.</p><ul><li><a href="https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play/">An Interview With Roblox CEO David Baszucki About Aggregating Play</a> — Stratechery</li><li><a href="https://latent.space/p/ainews-d-day-decision-models-day/">[AINews] D-Day (Decision Models Day)</a> — Latent Space</li><li><a href="https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/">[AINews] Mercor $750m Series D at $20B valuation, $3B run rate</a> — Latent Space</li></ul>]]></content:encoded>
+      <itunes:title>Episode 12 — 2026-11-12</itunes:title>
+      <itunes:summary>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play/"&gt;An Interview With Roblox CEO David Baszucki About Aggregating Play&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/ainews-d-day-decision-models-day/"&gt;[AINews] D-Day (Decision Models Day)&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/"&gt;[AINews] Mercor $750m Series D at $20B valuation, $3B run rate&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Office Hours</itunes:author>
+      <itunes:duration>614</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/episodes/2026-11-12.mp3" length="7374538" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Episode 11 — 2026-11-05</title>
       <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
