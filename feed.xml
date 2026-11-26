@@ -8,7 +8,7 @@
     <description>The Saturday-morning on-ramp for one instructor: what tomorrow's class teaches, the real-world cases that are not on the slides, and only the week's news that a product manager can use in the room — every term in plain words.</description>
     <language>en-us</language>
     <copyright>Office Hours</copyright>
-    <lastBuildDate>Thu, 19 Nov 2026 19:10:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 18:13:27 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/cover.jpg</url>
@@ -22,6 +22,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category>
     <itunes:owner><itunes:name>Office Hours</itunes:name><itunes:email>12261227+adil1248@users.noreply.github.com</itunes:email></itunes:owner>
+    <item>
+      <title>Episode 14 — 2026-11-26</title>
+      <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
+      <guid isPermaLink="false">office-hours-2026-11-26-385f8bdd</guid>
+      <pubDate>Thu, 26 Nov 2026 18:08:57 +0000</pubDate>
+      <description>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://arxiv.org/abs/2611.31833"&gt;Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability&lt;/a&gt; — arXiv cs.AI&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo/"&gt;Why Linear says Issue Tracking is Dead — Cristina Cordova, COO&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/down-in-dc/"&gt;2026.47: Down in DC&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>Sources behind this episode.</p><ul><li><a href="https://arxiv.org/abs/2611.31833">Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability</a> — arXiv cs.AI</li><li><a href="https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo/">Why Linear says Issue Tracking is Dead — Cristina Cordova, COO</a> — Latent Space</li><li><a href="https://stratechery.com/2026/down-in-dc/">2026.47: Down in DC</a> — Stratechery</li></ul>]]></content:encoded>
+      <itunes:title>Episode 14 — 2026-11-26</itunes:title>
+      <itunes:summary>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://arxiv.org/abs/2611.31833"&gt;Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability&lt;/a&gt; — arXiv cs.AI&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo/"&gt;Why Linear says Issue Tracking is Dead — Cristina Cordova, COO&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/down-in-dc/"&gt;2026.47: Down in DC&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Office Hours</itunes:author>
+      <itunes:duration>609</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/episodes/2026-11-26.mp3" length="7318427" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Episode 13 — 2026-11-19</title>
       <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
