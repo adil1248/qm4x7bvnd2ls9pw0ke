@@ -8,7 +8,7 @@
     <description>The Saturday-morning on-ramp for one instructor: what tomorrow's class teaches, the real-world cases that are not on the slides, and only the week's news that a product manager can use in the room — every term in plain words.</description>
     <language>en-us</language>
     <copyright>Office Hours</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 18:13:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:09:44 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/cover.jpg</url>
@@ -22,6 +22,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category>
     <itunes:owner><itunes:name>Office Hours</itunes:name><itunes:email>12261227+adil1248@users.noreply.github.com</itunes:email></itunes:owner>
+    <item>
+      <title>Episode 15 — 2026-12-03</title>
+      <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
+      <guid isPermaLink="false">office-hours-2026-12-03-4fc39eb6</guid>
+      <pubDate>Thu, 03 Dec 2026 21:37:47 +0000</pubDate>
+      <description>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"&gt;Building for two complementary modes of AI work&lt;/a&gt; — MIT Technology Review&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/canva/"&gt;How Canva Competes in the AI Era: Models, Evals &amp;amp; MCP&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/"&gt;Agentic Commerce and Cart Construction&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>Sources behind this episode.</p><ul><li><a href="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/">Building for two complementary modes of AI work</a> — MIT Technology Review</li><li><a href="https://latent.space/p/canva/">How Canva Competes in the AI Era: Models, Evals &amp; MCP</a> — Latent Space</li><li><a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/">Agentic Commerce and Cart Construction</a> — Stratechery</li></ul>]]></content:encoded>
+      <itunes:title>Episode 15 — 2026-12-03</itunes:title>
+      <itunes:summary>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"&gt;Building for two complementary modes of AI work&lt;/a&gt; — MIT Technology Review&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/canva/"&gt;How Canva Competes in the AI Era: Models, Evals &amp;amp; MCP&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/"&gt;Agentic Commerce and Cart Construction&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Office Hours</itunes:author>
+      <itunes:duration>578</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/episodes/2026-12-03.mp3" length="6939128" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Episode 14 — 2026-11-26</title>
       <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
