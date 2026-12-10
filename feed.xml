@@ -8,7 +8,7 @@
     <description>The Saturday-morning on-ramp for one instructor: what tomorrow's class teaches, the real-world cases that are not on the slides, and only the week's news that a product manager can use in the room — every term in plain words.</description>
     <language>en-us</language>
     <copyright>Office Hours</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 17:09:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:10:18 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/cover.jpg</url>
@@ -22,6 +22,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category>
     <itunes:owner><itunes:name>Office Hours</itunes:name><itunes:email>12261227+adil1248@users.noreply.github.com</itunes:email></itunes:owner>
+    <item>
+      <title>Episode 16 — 2026-12-10</title>
+      <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
+      <guid isPermaLink="false">office-hours-2026-12-10-5a020d1e</guid>
+      <pubDate>Thu, 10 Dec 2026 18:06:19 +0000</pubDate>
+      <description>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://latent.space/p/decision-models-security/"&gt;Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.15137"&gt;Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice&lt;/a&gt; — arXiv cs.AI&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/apify/"&gt;⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>Sources behind this episode.</p><ul><li><a href="https://latent.space/p/decision-models-security/">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a> — Latent Space</li><li><a href="https://arxiv.org/abs/2612.15137">Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice</a> — arXiv cs.AI</li><li><a href="https://latent.space/p/apify/">⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify</a> — Latent Space</li></ul>]]></content:encoded>
+      <itunes:title>Episode 16 — 2026-12-10</itunes:title>
+      <itunes:summary>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://latent.space/p/decision-models-security/"&gt;Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.15137"&gt;Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice&lt;/a&gt; — arXiv cs.AI&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/apify/"&gt;⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Office Hours</itunes:author>
+      <itunes:duration>688</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/episodes/2026-12-10.mp3" length="8260715" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Episode 15 — 2026-12-03</title>
       <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
