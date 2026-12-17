@@ -8,7 +8,7 @@
     <description>The Saturday-morning on-ramp for one instructor: what tomorrow's class teaches, the real-world cases that are not on the slides, and only the week's news that a product manager can use in the room — every term in plain words.</description>
     <language>en-us</language>
     <copyright>Office Hours</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 18:10:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:10:14 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/cover.jpg</url>
@@ -22,6 +22,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category>
     <itunes:owner><itunes:name>Office Hours</itunes:name><itunes:email>12261227+adil1248@users.noreply.github.com</itunes:email></itunes:owner>
+    <item>
+      <title>Episode 17 — 2026-12-17</title>
+      <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
+      <guid isPermaLink="false">office-hours-2026-12-17-e609982e</guid>
+      <pubDate>Thu, 17 Dec 2026 18:06:13 +0000</pubDate>
+      <description>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://latent.space/p/langchain-agents/"&gt;The State of Agent Engineering — Harrison Chase &amp;amp; Julia Schottenstein, LangChain&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://arxiv.org/abs/2506.21931"&gt;ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation&lt;/a&gt; — arXiv cs.AI&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"&gt;🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide&lt;/a&gt; — Lenny's Newsletter&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>Sources behind this episode.</p><ul><li><a href="https://latent.space/p/langchain-agents/">The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</a> — Latent Space</li><li><a href="https://arxiv.org/abs/2506.21931">ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation</a> — arXiv cs.AI</li><li><a href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how">🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide</a> — Lenny's Newsletter</li></ul>]]></content:encoded>
+      <itunes:title>Episode 17 — 2026-12-17</itunes:title>
+      <itunes:summary>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://latent.space/p/langchain-agents/"&gt;The State of Agent Engineering — Harrison Chase &amp;amp; Julia Schottenstein, LangChain&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://arxiv.org/abs/2506.21931"&gt;ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation&lt;/a&gt; — arXiv cs.AI&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"&gt;🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide&lt;/a&gt; — Lenny's Newsletter&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Office Hours</itunes:author>
+      <itunes:duration>552</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/episodes/2026-12-17.mp3" length="6633495" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Episode 16 — 2026-12-10</title>
       <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
