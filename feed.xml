@@ -8,7 +8,7 @@
     <description>The Saturday-morning on-ramp for one instructor: what tomorrow's class teaches, the real-world cases that are not on the slides, and only the week's news that a product manager can use in the room — every term in plain words.</description>
     <language>en-us</language>
     <copyright>Office Hours</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 18:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:11:15 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/cover.jpg</url>
@@ -22,6 +22,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category>
     <itunes:owner><itunes:name>Office Hours</itunes:name><itunes:email>12261227+adil1248@users.noreply.github.com</itunes:email></itunes:owner>
+    <item>
+      <title>Episode 18 — 2026-12-24</title>
+      <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
+      <guid isPermaLink="false">office-hours-2026-12-24-0a7a65dc</guid>
+      <pubDate>Thu, 24 Dec 2026 18:06:48 +0000</pubDate>
+      <description>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://latent.space/p/databricks-unity-ontology/"&gt;The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/the-2026-stratechery-year-in-review/"&gt;The 2026 Stratechery Year in Review&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"&gt;How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)&lt;/a&gt; — Lenny's Newsletter&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>Sources behind this episode.</p><ul><li><a href="https://latent.space/p/databricks-unity-ontology/">The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</a> — Latent Space</li><li><a href="https://stratechery.com/2026/the-2026-stratechery-year-in-review/">The 2026 Stratechery Year in Review</a> — Stratechery</li><li><a href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why">How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)</a> — Lenny's Newsletter</li></ul>]]></content:encoded>
+      <itunes:title>Episode 18 — 2026-12-24</itunes:title>
+      <itunes:summary>&lt;p&gt;Sources behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://latent.space/p/databricks-unity-ontology/"&gt;The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology&lt;/a&gt; — Latent Space&lt;/li&gt;&lt;li&gt;&lt;a href="https://stratechery.com/2026/the-2026-stratechery-year-in-review/"&gt;The 2026 Stratechery Year in Review&lt;/a&gt; — Stratechery&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"&gt;How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)&lt;/a&gt; — Lenny's Newsletter&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Office Hours</itunes:author>
+      <itunes:duration>638</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/episodes/2026-12-24.mp3" length="7661675" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Episode 17 — 2026-12-17</title>
       <link>https://adil1248.github.io/qm4x7bvnd2ls9pw0ke/</link>
